@@ -1,0 +1,4 @@
+Metric,Before Optimization,After Optimization,Improvement (%)
+Total Travel Distance,649.32,383.32,40.97
+Estimated Delivery Time,21.64,12.78,40.97
+Estimated Transportation Cost,649.32,383.32,40.97
